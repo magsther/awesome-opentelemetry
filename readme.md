@@ -478,6 +478,8 @@ Visualizing the distributed tracing data.
 - [Zipkin](https://zipkin.io)
 - [Teletrace](https://github.com/teletrace/teletrace)
 - [AspireDashboard](https://aspiredashboard.com/)
+- [AutoSRE OTLP JSON Trace Viewer](https://autosre.run/resources/tools/otlp-trace-viewer) - Free browser-only OpenTelemetry OTLP/HTTP JSON trace waterfall viewer and validator.
+
 
 ---
 
