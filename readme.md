@@ -207,6 +207,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [Datadog](https://docs.datadoghq.com/getting_started/tracing/)
 - [Dynatrace](https://www.dynatrace.com)
 - [Embrace](https://www.embrace.io)
+- [Flowhawk](https://flowhawk.dev)
 - [Grafana Labs](https://grafana.com/)
 - [groundcover](https://www.groundcover.com/)
 - [Honeycomb](https://www.honeycomb.io)
