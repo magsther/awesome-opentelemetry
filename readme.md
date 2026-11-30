@@ -318,6 +318,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [MongoDB Atlas](https://www.mongodb.com/docs/atlas/tutorial/otel-integration/) - Exports metrics to OpenTelemetry endpoints and database and audit logs over OTLP.
 - [MySQL](https://dev.mysql.com/doc/refman/8.4/en/telemetry-metrics.html) - Database and server telemetry with native OpenTelemetry metrics export over OTLP.
 - [NGINX](https://nginx.org/en/docs/ngx_otel_module.html) - Web server and reverse proxy with native OpenTelemetry distributed tracing and OTLP/gRPC export.
+- [SenHub Agent](https://agent.senhub.io/) - Open source OpenTelemetry agent for Linux and Windows hosts; collects metrics, logs and traces once and serves them over OTLP and to Prometheus, Zabbix, PRTG and Nagios at the same time.
 - [Traefik Proxy](https://doc.traefik.io/traefik/reference/install-configuration/observability/metrics/) - Reverse proxy and load balancer with native OpenTelemetry metrics and tracing over OTLP.
 
 ### Vendors Distro
