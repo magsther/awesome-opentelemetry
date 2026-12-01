@@ -484,6 +484,7 @@ Visualizing the distributed tracing data.
 ## Tools
 
 - [otel-budget-check](https://github.com/northstarappstudio-ops/otel-budget-check) - GitHub Action that fails PRs when OpenTelemetry telemetry exceeds your budget; catches observability cost and cardinality regressions before merge.
+- [contextpropagation.io](https://contextpropagation.io/) - Open test matrix of trace context and baggage propagation across OpenTelemetry, Datadog, Elastic APM and New Relic, 8 languages, HTTP/gRPC/Kafka/RabbitMQ.
 
 ---
 
