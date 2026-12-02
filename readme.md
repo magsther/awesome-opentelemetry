@@ -484,6 +484,7 @@ Visualizing the distributed tracing data.
 ## Tools
 
 - [otel-budget-check](https://github.com/northstarappstudio-ops/otel-budget-check) - GitHub Action that fails PRs when OpenTelemetry telemetry exceeds your budget; catches observability cost and cardinality regressions before merge.
+- [alert-archaeology](https://github.com/OpenGateAdmin/alert-archaeology) - Offline CLI that inventories Prometheus, Grafana, Datadog and legacy alert rules before a move to OpenTelemetry and flags metric and label renames, unit changes, missing owners and undocumented thresholds.
 
 ---
 
