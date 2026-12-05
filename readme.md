@@ -177,6 +177,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [Understanding OpenTelemetry Metrics: Type, Models and Best Practices](https://middleware.io/blog/opentelemetry-metrics/)
 - [OpenTelemetry Logs: A Complete Guide](https://middleware.io/blog/opentelemetry-logs/)
 - [OpenTelemetry Explained: Traces, Metrics, Logs and the Collector](https://www.alekseialeinikov.com/en/blog/topics/devops/opentelemetry-explained-collector-otlp-tracing) - How the API, SDK, OTLP and Collector move data, agent vs gateway deployments, sampling and common production mistakes.
+- [We benchmarked frontier models for AI SRE](https://polylane.com/blog/we-benchmarked-frontier-models-for-ai-sre/) - ORCA-bench results for 11 frontier models and Polylane on the OpenTelemetry demo, with every trace public.
 ## Distributed Tracing Solutions
 
 ### Open Source
