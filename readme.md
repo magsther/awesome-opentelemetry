@@ -197,6 +197,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [MB3R Stack](https://github.com/MB3R-Lab/mb3r-stack) - Open-source model-based resilience toolchain that uses OpenTelemetry trace evidence for topology discovery, virtual failure simulation, continuous resilience assessment, and pre-release risk analysis.
 - [playwright-opentelemetry](https://github.com/endformdev/playwright-opentelemetry) - OpenTelemetry traces from Playwright tests - with context propagation, OTLP export, and a viewer that pairs browser screenshots with backend spans.
 - [Flare](https://github.com/aminparsa18/Flare.Net) - Self-hosted, OTLP-native observability platform for .NET. Logs, traces and metrics correlated in one UI, stored in ClickHouse, with alerting and a .NET Aspire hosting integration.
+- [cetra](https://github.com/cetra-ai/cetra) - Open-source LLM and AI agent observability and evaluation platform in one Rust binary. Ingests OpenTelemetry traces over OTLP/HTTP and gRPC (GenAI and OpenInference conventions) for traces, evals, SQL queries and alerts.
 ### Vendors
 
 - [Aspecto](https://www.aspecto.io)
