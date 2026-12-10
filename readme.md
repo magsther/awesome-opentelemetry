@@ -217,6 +217,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [Logz.io](https://logz.io)
 - [Lumigo](https://lumigo.io)
 - [Metoro](https://metoro.io)
+- [Middle Monitor](https://middlemonitor.io)
 - [Middleware](https://middleware.io/)
 - [New Relic](https://newrelic.com)
 - [Oodle AI](https://oodle.ai)
