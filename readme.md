@@ -461,6 +461,7 @@ The OpenTelemetry collectors require a persistent storage backend.
 - [Thanos](https://thanos.io/)
 - [Bilis](https://github.com/bilisapp/bilis) - self-hostable log storage and search: OTLP/HTTP log ingest into ClickHouse with a built-in search and live-tail UI
 - [Fanout](https://github.com/labstack/fanout) - open source, single-binary OpenTelemetry backend that stores traces, logs and metrics as Parquet and queries them with embedded DuckDB
+- [Netdata](https://www.netdata.cloud/opentelemetry/) - observability platform that ingests OpenTelemetry metrics, logs and traces over OTLP (gRPC and HTTP), with per-second metrics, a traces explorer, service maps and ML anomaly detection on every metric
 
 
 ### Ingester
