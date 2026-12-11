@@ -225,6 +225,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [Pydantic Logfire](https://pydantic.dev/logfire)
 - [SigNoz](https://signoz.io/)
 - [Splunk](https://www.splunk.com)
+- [Squasher](https://squasher.ai)
 - [TelemetryHub](https://telemetryhub.com/)
 - [TraceKit](https://tracekit.dev)
 - [Yorker](https://yorkermonitoring.com)
