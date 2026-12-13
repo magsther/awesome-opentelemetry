@@ -478,6 +478,7 @@ Visualizing the distributed tracing data.
 - [Zipkin](https://zipkin.io)
 - [Teletrace](https://github.com/teletrace/teletrace)
 - [AspireDashboard](https://aspiredashboard.com/)
+- [OTLP Trace Viewer](https://otlpview.pages.dev/) - Open-source client-side browser visualizer for binary OTLP Protobuf (`.pb`), Collector `fileexporter` NDJSON, Gzip, and Jaeger JSON trace files ([GitHub](https://github.com/llzclm1/otlp-trace-viewer)).
 
 ---
 
