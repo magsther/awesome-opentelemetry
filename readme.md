@@ -484,6 +484,7 @@ Visualizing the distributed tracing data.
 ## Tools
 
 - [otel-budget-check](https://github.com/northstarappstudio-ops/otel-budget-check) - GitHub Action that fails PRs when OpenTelemetry telemetry exceeds your budget; catches observability cost and cardinality regressions before merge.
+- [CardiGauge](https://github.com/redpeak-software/cardigauge-action) - Offline OpenTelemetry, Prometheus, Datadog, and PromQL cardinality risk linter (zero-dependency Python CLI, GitHub Action, and stdio MCP server).
 
 ---
 
