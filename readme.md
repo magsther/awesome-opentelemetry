@@ -483,6 +483,7 @@ Visualizing the distributed tracing data.
 
 ## Tools
 
+- [NeoMundi OpenTelemetry span processor](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/otel) - Python span processor for submitting selected GenAI interactions to a hosted measurement API and linking the returned request ID to the same trace; requires declared provider usage and an API key.
 - [otel-budget-check](https://github.com/northstarappstudio-ops/otel-budget-check) - GitHub Action that fails PRs when OpenTelemetry telemetry exceeds your budget; catches observability cost and cardinality regressions before merge.
 
 ---
