@@ -483,6 +483,7 @@ Visualizing the distributed tracing data.
 
 ## Tools
 
+- [apiprofiler](https://github.com/jul6art/apiprofiler) - Per-request profiler for Node.js backends built on OpenTelemetry instrumentations; shows each request's SQL queries, outgoing calls and timeline in a local web UI, flags N+1 queries, and joins an existing tracer provider so the application's exporters keep every span.
 - [otel-budget-check](https://github.com/northstarappstudio-ops/otel-budget-check) - GitHub Action that fails PRs when OpenTelemetry telemetry exceeds your budget; catches observability cost and cardinality regressions before merge.
 
 ---
