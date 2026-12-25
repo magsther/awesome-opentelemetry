@@ -447,7 +447,8 @@ For vendor specific receivers/exporters, see [OpenTelemetry Collector Contrib](h
 ### Storage
 The OpenTelemetry collectors require a persistent storage backend.
 
-- [Cassandra](https://cassandra.apache.org/_/index.html) - open source NoSQL distributed database 
+- [Cassandra](https://cassandra.apache.org/_/index.html) - open source NoSQL distributed database
+-  [LynxDB](https://github.com/lynxbase/lynxdb) - S3-native search and columnar analytics database for logs and unstructured data, with PPL, SQL and LogSQL query frontends. 
 - [Elastic](https://www.elastic.co) - open search and analytics solution
 - [Jaeger](https://github.com/jaegertracing/jaeger) - distributed tracing platform created by Uber Technologies
 - [Oodle AI](https://oodle.ai) - AI-native observability platform for infrastructure, applications and AI agents. Compatible with OpenTelemetry, drop-in replacement for Prometheus, Grafana, Elasticsearch.
