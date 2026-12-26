@@ -483,6 +483,7 @@ Visualizing the distributed tracing data.
 
 ## Tools
 
+- [MetricGuard](https://github.com/Maffiay/metricguard) - Zero-dependency offline static linter CLI that detects high-cardinality OpenTelemetry, Prometheus, Datadog, AWS CloudWatch, and Sentry metric labels before merge and estimates monthly FinOps blast-radius cost.
 - [otel-budget-check](https://github.com/northstarappstudio-ops/otel-budget-check) - GitHub Action that fails PRs when OpenTelemetry telemetry exceeds your budget; catches observability cost and cardinality regressions before merge.
 
 ---
