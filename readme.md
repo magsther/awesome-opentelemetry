@@ -214,6 +214,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [Last9](https://last9.io/)
 - [Lightstep](https://lightstep.com)
 - [LogicMonitor](https://www.logicmonitor.com)
+- [Logika](https://logika.host/)
 - [Logz.io](https://logz.io)
 - [Lumigo](https://lumigo.io)
 - [Metoro](https://metoro.io)
