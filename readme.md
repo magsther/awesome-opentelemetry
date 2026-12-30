@@ -177,6 +177,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [Understanding OpenTelemetry Metrics: Type, Models and Best Practices](https://middleware.io/blog/opentelemetry-metrics/)
 - [OpenTelemetry Logs: A Complete Guide](https://middleware.io/blog/opentelemetry-logs/)
 - [OpenTelemetry Explained: Traces, Metrics, Logs and the Collector](https://www.alekseialeinikov.com/en/blog/topics/devops/opentelemetry-explained-collector-otlp-tracing) - How the API, SDK, OTLP and Collector move data, agent vs gateway deployments, sampling and common production mistakes.
+- [Observing Lambda durable functions](https://depot.dev/blog/observing-lambda-durable-functions) - How to trace functions that suspend and replay: capturing queue time with baggage, emitting each span once and grouping durable steps.
 ## Distributed Tracing Solutions
 
 ### Open Source
