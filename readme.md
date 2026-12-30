@@ -211,6 +211,7 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 - [groundcover](https://www.groundcover.com/)
 - [Honeycomb](https://www.honeycomb.io)
 - [Instana](https://www.instana.com)
+- [LangWatch](https://langwatch.ai)
 - [Last9](https://last9.io/)
 - [Lightstep](https://lightstep.com)
 - [LogicMonitor](https://www.logicmonitor.com)
