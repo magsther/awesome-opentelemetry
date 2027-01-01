@@ -484,6 +484,7 @@ Visualizing the distributed tracing data.
 ## Tools
 
 - [otel-budget-check](https://github.com/northstarappstudio-ops/otel-budget-check) - GitHub Action that fails PRs when OpenTelemetry telemetry exceeds your budget; catches observability cost and cardinality regressions before merge.
+- [TraceDiff](https://github.com/windsup516/TraceDiff) - Compares two OTLP/JSON traces locally and flags changes in span relationships, status and duration, or ambiguous matches between repeated spans.
 
 ---
 
